@@ -8,8 +8,8 @@ import (
 func CountAlpha(s string) int {
 	myCounter := 0
 	for _,c := range s {
-		if c >= 'A' && c <='Z' || c>='a' && c<='z'{
-			myCounter+=1
+		if (c >= 'A' && c <='Z') || (c>='a' && c<='z') {
+			myCounter++
 		}
 	}
 	return myCounter
